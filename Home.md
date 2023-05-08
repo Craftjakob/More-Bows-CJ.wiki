@@ -11,9 +11,7 @@ Netherite Bow         +4.0 Bonus Damage / 2415 Durability
 
 Crafting Recipe:
 
-![image](https://user-images.githubusercontent.com/107345776/179636656-bc6360f8-ebe0-43d8-b59f-ad09db619df0.png)
-![image](https://user-images.githubusercontent.com/107345776/179636711-8ce42618-297c-4e71-882b-2e4ef91b3986.png)
-![image](https://user-images.githubusercontent.com/107345776/179636742-a7511ef8-97c0-43fb-b60b-a881530cad70.png)
-![image](https://user-images.githubusercontent.com/107345776/179636762-8d85a323-3a3b-4343-ba73-6190fc593c21.png)
-![image](https://user-images.githubusercontent.com/107345776/179636790-cb8ae09e-1a50-45c0-b971-0614df7f5e78.png)
-![image](https://user-images.githubusercontent.com/107345776/179636816-cea993bc-f405-4d33-8331-7d1e0754c6ca.png)
+![](https://github.com/Craftjakob/More-Bows-CJ/blob/Wiki/Pictures/Crafting%20Recipes/Copper-,%20Iron-,%20Golden-,%20Emerald-,%20Diamond%20Bow%20Crafting%20Recipes.png?raw=true)
+
+![](https://github.com/Craftjakob/More-Bows-CJ/blob/Wiki/Pictures/Crafting%20Recipes/Netherite-%20and%20Enderite%20Bow%20Crafting%20Recipes.png?raw=true)
+![](https://github.com/Craftjakob/More-Bows-CJ/blob/Wiki/Pictures/Crafting%20Recipes/Gilded%20Netherite-%20and%20Gilded%20Enderite%20Bow%20Crafting%20Recipes.png?raw=true)
